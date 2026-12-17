@@ -1,0 +1,84 @@
+{
+  "deliveries": [
+    {
+      "id": "D-101",
+      "zone": "North",
+      "status": "delivered",
+      "promisedHour": 9,
+      "deliveredHour": 8.5,
+      "attempts": 1
+    },
+    {
+      "id": "D-102",
+      "zone": "Center",
+      "status": "delivered",
+      "promisedHour": 9.5,
+      "deliveredHour": 10.25,
+      "attempts": 2
+    },
+    {
+      "id": "D-103",
+      "zone": "South",
+      "status": "delivered",
+      "promisedHour": 10,
+      "deliveredHour": 10,
+      "attempts": 1
+    },
+    {
+      "id": "D-104",
+      "zone": "East",
+      "status": "pending",
+      "promisedHour": 11,
+      "deliveredHour": null,
+      "attempts": 1
+    },
+    {
+      "id": "D-105",
+      "zone": "West",
+      "status": "delivered",
+      "promisedHour": 11.5,
+      "deliveredHour": 12.5,
+      "attempts": 3
+    },
+    {
+      "id": "D-106",
+      "zone": "North",
+      "status": "failed",
+      "promisedHour": 12,
+      "deliveredHour": null,
+      "attempts": 3
+    },
+    {
+      "id": "D-107",
+      "zone": "South",
+      "status": "delivered",
+      "promisedHour": 13,
+      "deliveredHour": 12.75,
+      "attempts": 1
+    },
+    {
+      "id": "D-108",
+      "zone": "East",
+      "status": "delivered",
+      "promisedHour": 14,
+      "deliveredHour": 14.5,
+      "attempts": 2
+    },
+    {
+      "id": "D-109",
+      "zone": "Center",
+      "status": "pending",
+      "promisedHour": 15,
+      "deliveredHour": null,
+      "attempts": 1
+    },
+    {
+      "id": "D-110",
+      "zone": "West",
+      "status": "delivered",
+      "promisedHour": 16,
+      "deliveredHour": 15.5,
+      "attempts": 1
+    }
+  ]
+}
